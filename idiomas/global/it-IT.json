@@ -2205,7 +2205,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?** (impossibile leggere dopo rate limit)",
 				"completeResourcesHeader": "Risorse",
 				"completeResourcesUnreadable": "⚠️ Impossibile leggere il saldo finale; le risorse sono state comunque consumate. Riavvia il gioco per vedere il totale.",
-				"noResourcesSpent": "Nessun consumo di risorse rilevato."
+				"noResourcesSpent": "Nessun consumo di risorse rilevato.",
+				"btnSummary": "Riepilogo",
+				"btnBack": "Indietro",
+				"summaryLoading": "Calcolo del riepilogo del libro...",
+				"summaryTitle": "Libro delle collezioni",
+				"summaryLevel": "Livello",
+				"summaryUnslot": "Speso",
+				"summarySlotted": "Oggetti nel libro",
+				"summaryMaxed": "Già al massimo",
+				"summaryNeedsUpgrade": "Da portare al massimo",
+				"summaryUpcoming": "Prossime ricompense",
+				"summaryNoUpcoming": "Nessun'altra ricompensa di livello",
+				"summaryResourcesToMax": "Risorse per massimizzare gli oggetti del libro",
+				"summaryFooter": "Riepilogo del libro delle collezioni"
 			},
 			"party": {
 				"title": "Party",

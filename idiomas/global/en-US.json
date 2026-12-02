@@ -2172,7 +2172,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?** (could not read after rate limit)",
 				"completeResourcesHeader": "Resources",
 				"completeResourcesUnreadable": "⚠️ Could not read the final balance; resources were still spent. Restart the game to see totals.",
-				"noResourcesSpent": "No resource consumption detected."
+				"noResourcesSpent": "No resource consumption detected.",
+				"btnSummary": "Summary",
+				"btnBack": "Back",
+				"summaryLoading": "Calculating collection book summary...",
+				"summaryTitle": "Collection book",
+				"summaryLevel": "Level",
+				"summaryUnslot": "Spent",
+				"summarySlotted": "Items in the book",
+				"summaryMaxed": "Already maxed",
+				"summaryNeedsUpgrade": "Still need maxing",
+				"summaryUpcoming": "Upcoming rewards",
+				"summaryNoUpcoming": "No more level rewards",
+				"summaryResourcesToMax": "Resources to max book items",
+				"summaryFooter": "Collection book summary"
 			},
 			"party": {
 				"title": "Party",

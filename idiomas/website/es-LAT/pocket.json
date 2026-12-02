@@ -86,8 +86,6 @@
     "collectionBookDesc": "Mejorar ítems del libro STW",
     "brSpirits": "Espíritus",
     "brSpiritsDesc": "Sprites Magpie de la cuenta",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Códigos del panel admin",
     "xpBoosts": "Boosts XP",
     "xpBoostsDesc": "Boosts personales y de equipo",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Amigos",
     "collectionBook": "Libro de colección",
     "brSpirits": "Espíritus",
-    "adminPanel": "Admin panel",
     "xpBoosts": "Boosts XP",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "Estado",
       "variant": "Variante"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Cuenta activa",
-    "refresh": "Actualizar",
-    "redeem": "Canjear",
-    "redeemAll": "Todas",
-    "redeeming": "Canjeando…",
-    "done": "Canje finalizado.",
-    "empty": "No hay códigos pendientes.",
-    "meta": "{needed} pendientes · {skipped} omitidos",
-    "accountSummary": "OK {ok} · Fallos {fail} · Omitidos {skipped}",
-    "kind": {
-      "ok": "Canjeado",
-      "lobby": "Solo lobby",
-      "unavailable": "No disponible / ya tenido",
-      "invalid": "Código inválido",
-      "error": "Error al canjear"
-    },
-    "errors": {
-      "fetchFailed": "No se pudieron cargar los códigos.",
-      "redeemFailed": "No se pudo completar el canje.",
-      "premiumRequired": "Premium necesario para todas las cuentas."
-    },
-    "metaNeeded": "{n} pendientes",
-    "metaSkipped": "{n} omitidos",
-    "reusable": "Reutilizable"
   },
   "xpBoosts": {
     "title": "Boosts XP",

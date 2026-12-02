@@ -2190,7 +2190,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?** (nach Rate-Limit nicht lesbar)",
 				"completeResourcesHeader": "Ressourcen",
 				"completeResourcesUnreadable": "⚠️ Endstand konnte nicht gelesen werden; Ressourcen wurden trotzdem verbraucht. Starte das Spiel neu, um die Werte zu sehen.",
-				"noResourcesSpent": "Kein Ressourcenverbrauch erkannt."
+				"noResourcesSpent": "Kein Ressourcenverbrauch erkannt.",
+				"btnSummary": "Übersicht",
+				"btnBack": "Zurück",
+				"summaryLoading": "Sammelbuch-Übersicht wird berechnet...",
+				"summaryTitle": "Sammelbuch",
+				"summaryLevel": "Stufe",
+				"summaryUnslot": "Ausgegeben",
+				"summarySlotted": "Gegenstände im Buch",
+				"summaryMaxed": "Bereits am Maximum",
+				"summaryNeedsUpgrade": "Noch zu maximieren",
+				"summaryUpcoming": "Nächste Belohnungen",
+				"summaryNoUpcoming": "Keine weiteren Stufenbelohnungen",
+				"summaryResourcesToMax": "Ressourcen zum Maximieren der Buchgegenstände",
+				"summaryFooter": "Sammelbuch-Übersicht"
 			},
 			"party": {
 				"title": "Party",

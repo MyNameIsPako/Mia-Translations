@@ -2171,7 +2171,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?** (lecture impossible après rate limit)",
 				"completeResourcesHeader": "Ressources",
 				"completeResourcesUnreadable": "⚠️ Impossible de lire le solde final ; les ressources ont bien été consommées. Redémarrez le jeu pour voir le total.",
-				"noResourcesSpent": "Aucune consommation de ressources détectée."
+				"noResourcesSpent": "Aucune consommation de ressources détectée.",
+				"btnSummary": "Résumé",
+				"btnBack": "Retour",
+				"summaryLoading": "Calcul du résumé du livre...",
+				"summaryTitle": "Livre de collection",
+				"summaryLevel": "Niveau",
+				"summaryUnslot": "Dépensé",
+				"summarySlotted": "Objets dans le livre",
+				"summaryMaxed": "Déjà au max",
+				"summaryNeedsUpgrade": "Encore à maximiser",
+				"summaryUpcoming": "Récompenses à venir",
+				"summaryNoUpcoming": "Plus de récompenses de niveau",
+				"summaryResourcesToMax": "Ressources pour maximiser les objets du livre",
+				"summaryFooter": "Résumé du livre de collection"
 			},
 			"party": {
 				"title": "Partie",

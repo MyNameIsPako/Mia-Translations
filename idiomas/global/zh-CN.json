@@ -2206,7 +2206,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?**（速率限制后无法读取）",
 				"completeResourcesHeader": "资源",
 				"completeResourcesUnreadable": "⚠️ 无法读取最终余额；资源已被消耗。重启游戏查看总数。",
-				"noResourcesSpent": "未检测到资源消耗。"
+				"noResourcesSpent": "未检测到资源消耗。",
+				"btnSummary": "摘要",
+				"btnBack": "返回",
+				"summaryLoading": "正在计算收藏书摘要...",
+				"summaryTitle": "收藏书",
+				"summaryLevel": "等级",
+				"summaryUnslot": "已花费",
+				"summarySlotted": "书中物品",
+				"summaryMaxed": "已满级",
+				"summaryNeedsUpgrade": "仍需满级",
+				"summaryUpcoming": "即将获得的奖励",
+				"summaryNoUpcoming": "没有更多等级奖励",
+				"summaryResourcesToMax": "拉满书内物品所需资源",
+				"summaryFooter": "收藏书摘要"
 			},
 			"party": {
 				"title": "队伍",

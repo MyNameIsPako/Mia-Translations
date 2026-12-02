@@ -2172,7 +2172,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?** (rate limit sonrası okunamadı)",
 				"completeResourcesHeader": "Kaynaklar",
 				"completeResourcesUnreadable": "⚠️ Son bakiye okunamadı; kaynaklar yine de harcandı. Toplamı görmek için oyunu yeniden başlat.",
-				"noResourcesSpent": "Kaynak tüketimi tespit edilmedi."
+				"noResourcesSpent": "Kaynak tüketimi tespit edilmedi.",
+				"btnSummary": "Özet",
+				"btnBack": "Geri",
+				"summaryLoading": "Koleksiyon kitabı özeti hesaplanıyor...",
+				"summaryTitle": "Koleksiyon kitabı",
+				"summaryLevel": "Seviye",
+				"summaryUnslot": "Harcanan",
+				"summarySlotted": "Kitaptaki öğeler",
+				"summaryMaxed": "Zaten maksimumda",
+				"summaryNeedsUpgrade": "Hâlâ maksimize edilecek",
+				"summaryUpcoming": "Yaklaşan ödüller",
+				"summaryNoUpcoming": "Başka seviye ödülü yok",
+				"summaryResourcesToMax": "Kitaptaki öğeleri maksimize etmek için kaynaklar",
+				"summaryFooter": "Koleksiyon kitabı özeti"
 			},
 			"party": {
 				"title": "Parti",

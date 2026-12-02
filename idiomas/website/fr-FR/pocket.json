@@ -86,8 +86,6 @@
     "collectionBookDesc": "Améliorer les objets du livre STW",
     "brSpirits": "Esprits",
     "brSpiritsDesc": "Sprites Magpie du compte",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Codes du panel admin",
     "xpBoosts": "Boosts XP",
     "xpBoostsDesc": "Boosts perso et d’équipe",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Amis",
     "collectionBook": "Livre de collection",
     "brSpirits": "Esprits",
-    "adminPanel": "Admin panel",
     "xpBoosts": "Boosts XP",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "État",
       "variant": "Variante"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Compte actif",
-    "refresh": "Actualiser",
-    "redeem": "Échanger",
-    "redeemAll": "Tous",
-    "redeeming": "Échange en cours…",
-    "done": "Échange terminé.",
-    "empty": "Aucun code en attente.",
-    "meta": "{needed} en attente · {skipped} ignorés",
-    "accountSummary": "OK {ok} · Échecs {fail} · Ignorés {skipped}",
-    "kind": {
-      "ok": "Échangé",
-      "lobby": "Lobby seulement",
-      "unavailable": "Indisponible / déjà possédé",
-      "invalid": "Code invalide",
-      "error": "Erreur d’échange"
-    },
-    "errors": {
-      "fetchFailed": "Impossible de charger les codes.",
-      "redeemFailed": "Impossible de terminer l’échange.",
-      "premiumRequired": "Premium requis pour tous les comptes."
-    },
-    "metaNeeded": "{n} en attente",
-    "metaSkipped": "{n} ignorés",
-    "reusable": "Réutilisable"
   },
   "xpBoosts": {
     "title": "Boosts XP",

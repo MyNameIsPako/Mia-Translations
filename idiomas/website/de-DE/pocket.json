@@ -86,8 +86,6 @@
     "collectionBookDesc": "STW-Sammlungsbuch-Items verbessern",
     "brSpirits": "Geister",
     "brSpiritsDesc": "Magpie-Sprites des Kontos",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Codes vom Admin panel",
     "xpBoosts": "XP-Boosts",
     "xpBoostsDesc": "Persönliche und Team-Boosts",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Freunde",
     "collectionBook": "Sammlungsbuch",
     "brSpirits": "Geister",
-    "adminPanel": "Admin panel",
     "xpBoosts": "XP-Boosts",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "Status",
       "variant": "Variante"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Aktives Konto",
-    "refresh": "Aktualisieren",
-    "redeem": "Einlösen",
-    "redeemAll": "Alle",
-    "redeeming": "Wird eingelöst…",
-    "done": "Einlösen abgeschlossen.",
-    "empty": "Keine ausstehenden Codes.",
-    "meta": "{needed} ausstehend · {skipped} übersprungen",
-    "accountSummary": "OK {ok} · Fehler {fail} · Übersprungen {skipped}",
-    "kind": {
-      "ok": "Eingelöst",
-      "lobby": "Nur Lobby",
-      "unavailable": "Nicht verfügbar / bereits vorhanden",
-      "invalid": "Ungültiger Code",
-      "error": "Fehler beim Einlösen"
-    },
-    "errors": {
-      "fetchFailed": "Codes konnten nicht geladen werden.",
-      "redeemFailed": "Einlösen konnte nicht abgeschlossen werden.",
-      "premiumRequired": "Premium nötig für alle Konten."
-    },
-    "metaNeeded": "{n} ausstehend",
-    "metaSkipped": "{n} übersprungen",
-    "reusable": "Wiederverwendbar"
   },
   "xpBoosts": {
     "title": "XP-Boosts",

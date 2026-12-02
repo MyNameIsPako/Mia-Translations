@@ -86,8 +86,6 @@
     "collectionBookDesc": "STW koleksiyon kitabı öğelerini yükselt",
     "brSpirits": "Ruhlar",
     "brSpiritsDesc": "Hesabın Magpie sprite’ları",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Yönetim paneli kodları",
     "xpBoosts": "Boosts XP",
     "xpBoostsDesc": "Kişisel ve takım boost’ları",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Arkadaşlar",
     "collectionBook": "Koleksiyon kitabı",
     "brSpirits": "Ruhlar",
-    "adminPanel": "Admin panel",
     "xpBoosts": "Boosts XP",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "Durum",
       "variant": "Varyant"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Aktif hesap",
-    "refresh": "Yenile",
-    "redeem": "Kullan",
-    "redeemAll": "Tümü",
-    "redeeming": "Kullanılıyor…",
-    "done": "Kullanım tamamlandı.",
-    "empty": "Bekleyen kod yok.",
-    "meta": "{needed} bekleyen · {skipped} atlanan",
-    "accountSummary": "OK {ok} · Hata {fail} · Atlanan {skipped}",
-    "kind": {
-      "ok": "Kullanıldı",
-      "lobby": "Yalnızca lobi",
-      "unavailable": "Kullanılamaz / zaten var",
-      "invalid": "Geçersiz kod",
-      "error": "Kullanım hatası"
-    },
-    "errors": {
-      "fetchFailed": "Kodlar yüklenemedi.",
-      "redeemFailed": "Kullanım tamamlanamadı.",
-      "premiumRequired": "Tüm hesaplar için Premium gerekli."
-    },
-    "metaNeeded": "{n} bekleyen",
-    "metaSkipped": "{n} atlanan",
-    "reusable": "Yeniden kullanılabilir"
   },
   "xpBoosts": {
     "title": "Boosts XP",

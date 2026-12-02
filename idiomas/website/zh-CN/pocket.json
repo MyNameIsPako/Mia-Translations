@@ -86,8 +86,6 @@
     "collectionBookDesc": "升级 STW 收藏书物品",
     "brSpirits": "精灵",
     "brSpiritsDesc": "账号 Magpie 精灵",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "管理面板代码",
     "xpBoosts": "Boosts XP",
     "xpBoostsDesc": "个人与队伍加速",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "好友",
     "collectionBook": "收藏书",
     "brSpirits": "精灵",
-    "adminPanel": "Admin panel",
     "xpBoosts": "Boosts XP",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "状态",
       "variant": "变体"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "当前账号",
-    "refresh": "刷新",
-    "redeem": "兑换",
-    "redeemAll": "全部",
-    "redeeming": "兑换中…",
-    "done": "兑换完成。",
-    "empty": "没有待兑换代码。",
-    "meta": "{needed} 待兑换 · {skipped} 已跳过",
-    "accountSummary": "OK {ok} · 失败 {fail} · 跳过 {skipped}",
-    "kind": {
-      "ok": "已兑换",
-      "lobby": "仅大厅",
-      "unavailable": "不可用 / 已拥有",
-      "invalid": "无效代码",
-      "error": "兑换错误"
-    },
-    "errors": {
-      "fetchFailed": "无法加载代码。",
-      "redeemFailed": "无法完成兑换。",
-      "premiumRequired": "全部账号需要 Premium。"
-    },
-    "metaNeeded": "{n} 待兑换",
-    "metaSkipped": "{n} 已跳过",
-    "reusable": "可重复使用"
   },
   "xpBoosts": {
     "title": "Boosts XP",

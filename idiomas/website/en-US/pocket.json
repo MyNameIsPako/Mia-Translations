@@ -86,8 +86,6 @@
     "collectionBookDesc": "Upgrade STW collection book items",
     "brSpirits": "Spirits",
     "brSpiritsDesc": "Account Magpie sprites",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Admin panel codes",
     "xpBoosts": "XP Boosts",
     "xpBoostsDesc": "Personal and team boosts",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Friends",
     "collectionBook": "Collection Book",
     "brSpirits": "Spirits",
-    "adminPanel": "Admin panel",
     "xpBoosts": "XP Boosts",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "Status",
       "variant": "Variant"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Active account",
-    "refresh": "Refresh",
-    "redeem": "Redeem",
-    "redeemAll": "All",
-    "redeeming": "Redeeming…",
-    "done": "Redeem finished.",
-    "empty": "No pending codes.",
-    "meta": "{needed} pending · {skipped} skipped",
-    "accountSummary": "OK {ok} · Failed {fail} · Skipped {skipped}",
-    "kind": {
-      "ok": "Redeemed",
-      "lobby": "Lobby only",
-      "unavailable": "Unavailable / already owned",
-      "invalid": "Invalid code",
-      "error": "Redeem error"
-    },
-    "errors": {
-      "fetchFailed": "Could not load codes.",
-      "redeemFailed": "Could not complete redeem.",
-      "premiumRequired": "Premium required for all accounts."
-    },
-    "metaNeeded": "{n} pending",
-    "metaSkipped": "{n} skipped",
-    "reusable": "Reusable"
   },
   "xpBoosts": {
     "title": "XP Boosts",

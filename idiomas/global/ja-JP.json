@@ -2206,7 +2206,20 @@
 				"completeBookLevelUnknown": "**{before}** → **?** (レート制限後に読み取れませんでした)",
 				"completeResourcesHeader": "リソース",
 				"completeResourcesUnreadable": "⚠️ 最終残高を読み取れませんでした。リソースは消費されています。合計を確認するにはゲームを再起動してください。",
-				"noResourcesSpent": "リソース消費は検出されませんでした。"
+				"noResourcesSpent": "リソース消費は検出されませんでした。",
+				"btnSummary": "概要",
+				"btnBack": "戻る",
+				"summaryLoading": "コレクションブックの概要を計算中...",
+				"summaryTitle": "コレクションブック",
+				"summaryLevel": "レベル",
+				"summaryUnslot": "消費",
+				"summarySlotted": "ブック内のアイテム",
+				"summaryMaxed": "すでに最大",
+				"summaryNeedsUpgrade": "まだ最大にできる",
+				"summaryUpcoming": "次の報酬",
+				"summaryNoUpcoming": "これ以上のレベル報酬はありません",
+				"summaryResourcesToMax": "ブック内アイテムを最大にする資源",
+				"summaryFooter": "コレクションブック概要"
 			},
 			"party": {
 				"title": "パーティ",

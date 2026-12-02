@@ -86,8 +86,6 @@
     "collectionBookDesc": "Migliora oggetti del libro STW",
     "brSpirits": "Spiriti",
     "brSpiritsDesc": "Sprite Magpie dell'account",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Codici del pannello admin",
     "xpBoosts": "Boost XP",
     "xpBoostsDesc": "Boost personali e di squadra",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Amici",
     "collectionBook": "Libro collezione",
     "brSpirits": "Spiriti",
-    "adminPanel": "Admin panel",
     "xpBoosts": "Boost XP",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "Stato",
       "variant": "Variante"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Account attivo",
-    "refresh": "Aggiorna",
-    "redeem": "Riscatta",
-    "redeemAll": "Tutte",
-    "redeeming": "Riscatto…",
-    "done": "Riscatto completato.",
-    "empty": "Nessun codice in sospeso.",
-    "meta": "{needed} in sospeso · {skipped} saltati",
-    "accountSummary": "OK {ok} · Errori {fail} · Saltati {skipped}",
-    "kind": {
-      "ok": "Riscattato",
-      "lobby": "Solo lobby",
-      "unavailable": "Non disponibile / già avuto",
-      "invalid": "Codice non valido",
-      "error": "Errore nel riscatto"
-    },
-    "errors": {
-      "fetchFailed": "Impossibile caricare i codici.",
-      "redeemFailed": "Impossibile completare il riscatto.",
-      "premiumRequired": "Premium necessario per tutti gli account."
-    },
-    "metaNeeded": "{n} in sospeso",
-    "metaSkipped": "{n} saltati",
-    "reusable": "Riutilizzabile"
   },
   "xpBoosts": {
     "title": "Boost XP",

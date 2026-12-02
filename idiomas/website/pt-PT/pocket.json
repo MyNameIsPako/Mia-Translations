@@ -86,8 +86,6 @@
     "collectionBookDesc": "Melhorar itens do livro STW",
     "brSpirits": "Espíritos",
     "brSpiritsDesc": "Sprites Magpie da conta",
-    "adminPanel": "Admin panel",
-    "adminPanelDesc": "Códigos do painel admin",
     "xpBoosts": "Boosts XP",
     "xpBoostsDesc": "Boosts pessoais e de equipa",
     "communityBuilds": "Builds",
@@ -205,7 +203,6 @@
     "friends": "Amigos",
     "collectionBook": "Livro de coleção",
     "brSpirits": "Espíritos",
-    "adminPanel": "Admin panel",
     "xpBoosts": "Boosts XP",
     "communityBuilds": "Builds",
     "miaChecker": "Mia Checker",
@@ -1157,33 +1154,6 @@
       "status": "Estado",
       "variant": "Variante"
     }
-  },
-  "adminPanel": {
-    "title": "Admin panel",
-    "activeAccount": "Conta ativa",
-    "refresh": "Atualizar",
-    "redeem": "Resgatar",
-    "redeemAll": "Todas",
-    "redeeming": "A resgatar…",
-    "done": "Resgate concluído.",
-    "empty": "Não há códigos pendentes.",
-    "meta": "{needed} pendentes · {skipped} omitidos",
-    "accountSummary": "OK {ok} · Falhas {fail} · Omitidos {skipped}",
-    "kind": {
-      "ok": "Resgatado",
-      "lobby": "Só lobby",
-      "unavailable": "Indisponível / já obtido",
-      "invalid": "Código inválido",
-      "error": "Erro ao resgatar"
-    },
-    "errors": {
-      "fetchFailed": "Não foi possível carregar os códigos.",
-      "redeemFailed": "Não foi possível concluir o resgate.",
-      "premiumRequired": "Premium necessário para todas as contas."
-    },
-    "metaNeeded": "{n} pendentes",
-    "metaSkipped": "{n} omitidos",
-    "reusable": "Reutilizável"
   },
   "xpBoosts": {
     "title": "Boosts XP",
