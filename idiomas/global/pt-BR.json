@@ -500,13 +500,24 @@
 			},
 			"crew": {
 				"msg1": "**Fortnite Crew**",
-				"msg2": "**Inscrito:**",
-				"msg3": "**Plataforma de cobrança:**",
-				"msg4": "**Última renovação:**",
-				"msg5": "**Renovação automática:**",
-				"msg6": "**Próxima recompensa:**",
-				"msg7": "**Fim da assinatura:**",
-				"msg8": "Você não tem nenhuma assinatura ativa do **Fortnite Crew**."
+				"msg2": "**Status:**",
+				"msg3": "Ativo",
+				"msg4": "**Nível:**",
+				"msg5": "**Recompensa mensal:**",
+				"msg6": "**Próximo nível:**",
+				"msg7": "{tier} em {n} {months} ({vbucks})",
+				"msg8": "Você não tem nenhuma assinatura ativa do **Fortnite Crew**.",
+				"msg9": "**Renova:**",
+				"msg10": "**Renovação:**",
+				"msg11": "**Cobrança:**",
+				"msg12": "Renovação em espera",
+				"msg13": "Núcleo",
+				"msg14": "Bronze",
+				"msg15": "Prata",
+				"msg16": "Ouro",
+				"msg17": "mês",
+				"msg18": "meses",
+				"msg19": "Nível máximo"
 			},
 			"bp": {
 				"msg1": "Passe de Batalha",
@@ -617,7 +628,9 @@
 				"msg45": "Trick or Treat",
 				"msg48": "Todas as seasons",
 				"msg46": "Fortune",
-				"msg47": "Cursed"
+				"msg47": "Cursed",
+				"msg50": "Infinito",
+				"msg51": "Especial"
 			}
 		},
 		"cuenta": {
@@ -2385,9 +2398,9 @@
 				"msg26": "Recursos da temporada:",
 				"msg27": "Estrelas do Passe:",
 				"msg28": "Ouro:",
-				"msg29": "Coroa da vitória:",
-				"msg30": "Obtida:",
-				"msg31": "Coroas da vitória:",
+				"msg29": "Infinito:",
+				"msg30": "Nível Infinite:",
+				"msg31": "Recorde pessoal:",
 				"msg32": "Última partida jogada:",
 				"msg33": "Datas das partidas:",
 				"msg34": "**Primeira:**",
@@ -2436,7 +2449,9 @@
 				"msg77": "OG",
 				"msg78": "Getaway",
 				"msg79": "Construção:",
-				"msg80": "Zero construção:"
+				"msg80": "Zero construção:",
+				"msg81": "Recorde da temporada:",
+				"msg82": "Infinitos eliminados:"
 			},
 			"tienda": {
 				"msg1": "Loja Battle Royale",

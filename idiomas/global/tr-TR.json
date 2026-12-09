@@ -501,13 +501,24 @@
 			},
 			"crew": {
 				"msg1": "**Fortnite Crew**",
-				"msg2": "**Abonelik Durumu:**",
-				"msg3": "**Faturalama Platformu:**",
-				"msg4": "**Son Yenileme:**",
-				"msg5": "**Otomatik Yenileme:**",
-				"msg6": "**Sonraki Ödül:**",
-				"msg7": "**Abonelik Bitişi:**",
-				"msg8": "Aktif bir **Fortnite Crew** aboneliğiniz yok."
+				"msg2": "**Durum:**",
+				"msg3": "Aktif",
+				"msg4": "**Seviye:**",
+				"msg5": "**Aylık ödül:**",
+				"msg6": "**Sonraki seviye:**",
+				"msg7": "{tier} · {n} {months} ({vbucks})",
+				"msg8": "Aktif bir **Fortnite Crew** aboneliğiniz yok.",
+				"msg9": "**Yenilenecek:**",
+				"msg10": "**Yenileme:**",
+				"msg11": "**Faturalama:**",
+				"msg12": "Yenileme bekliyor",
+				"msg13": "Çekirdek",
+				"msg14": "Bronz",
+				"msg15": "Gümüş",
+				"msg16": "Altın",
+				"msg17": "ay",
+				"msg18": "ay",
+				"msg19": "En yüksek seviye"
 			},
 			"bp": {
 				"msg1": "Savaş Bileti",
@@ -618,7 +629,9 @@
 				"msg45": "Trick or Treat",
 				"msg48": "Tüm sezonlar",
 				"msg46": "Fortune",
-				"msg47": "Cursed"
+				"msg47": "Cursed",
+				"msg50": "Sonsuz",
+				"msg51": "Özel"
 			}
 		},
 		"cuenta": {
@@ -2352,9 +2365,9 @@
 				"msg26": "Sezon kaynakları:",
 				"msg27": "Battle yıldızları:",
 				"msg28": "Altın:",
-				"msg29": "Zafer tacı:",
-				"msg30": "Elde edilen:",
-				"msg31": "Zafer tacı sayısı:",
+				"msg29": "Infinite:",
+				"msg30": "Infinite seviyesi:",
+				"msg31": "Kişisel rekor:",
 				"msg32": "Son oynanan maç:",
 				"msg33": "Maç tarihleri:",
 				"msg34": "**İlk:**",
@@ -2403,7 +2416,9 @@
 				"msg77": "OG",
 				"msg78": "Getaway",
 				"msg79": "Yapılı:",
-				"msg80": "Yapısız:"
+				"msg80": "Yapısız:",
+				"msg81": "Sezon rekoru:",
+				"msg82": "Elenen Infinite:"
 			},
 			"tienda": {
 				"msg1": "Battle Royale Mağazası",

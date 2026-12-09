@@ -501,13 +501,24 @@
 			},
 			"crew": {
 				"msg1": "**Fortnite Crew**",
-				"msg2": "**Subscribed:**",
-				"msg3": "**Billing Platform:**",
-				"msg4": "**Last Renewal:**",
-				"msg5": "**Auto-Renewal:**",
-				"msg6": "**Next Reward:**",
-				"msg7": "**Subscription End:**",
-				"msg8": "You do not have any active **Fortnite Crew** subscription."
+				"msg2": "**Status:**",
+				"msg3": "Active",
+				"msg4": "**Tier:**",
+				"msg5": "**Monthly reward:**",
+				"msg6": "**Next tier:**",
+				"msg7": "{tier} in {n} {months} ({vbucks})",
+				"msg8": "You do not have any active **Fortnite Crew** subscription.",
+				"msg9": "**Will renew:**",
+				"msg10": "**Renewal on:**",
+				"msg11": "**Billing:**",
+				"msg12": "Renewal on hold",
+				"msg13": "Core",
+				"msg14": "Bronze",
+				"msg15": "Silver",
+				"msg16": "Gold",
+				"msg17": "month",
+				"msg18": "months",
+				"msg19": "Max tier"
 			},
 			"bp": {
 				"msg1": "Battle Pass",
@@ -618,7 +629,9 @@
 				"msg45": "Trick or Treat",
 				"msg48": "All Seasons",
 				"msg46": "Fortune",
-				"msg47": "Cursed"
+				"msg47": "Cursed",
+				"msg50": "Infinite",
+				"msg51": "Special"
 			}
 		},
 		"cuenta": {
@@ -2352,9 +2365,9 @@
 				"msg26": "Season resources:",
 				"msg27": "Battle stars:",
 				"msg28": "Gold:",
-				"msg29": "Victory crown:",
-				"msg30": "Obtained:",
-				"msg31": "Victory crowns:",
+				"msg29": "Infinite:",
+				"msg30": "Infinite Level:",
+				"msg31": "Personal Best:",
 				"msg32": "Last match played:",
 				"msg33": "Match dates:",
 				"msg34": "**First:**",
@@ -2403,7 +2416,9 @@
 				"msg77": "OG",
 				"msg78": "Getaway",
 				"msg79": "Build:",
-				"msg80": "Zero Build:"
+				"msg80": "Zero Build:",
+				"msg81": "Season Best:",
+				"msg82": "Infinites Eliminated:"
 			},
 			"tienda": {
 				"msg1": "Battle Royale Store",

@@ -500,13 +500,24 @@
 			},
 			"crew": {
 				"msg1": "**Fortnite Crew**",
-				"msg2": "**Subscrito:**",
-				"msg3": "**Plataforma de facturación:**",
-				"msg4": "**Ultima renovación:**",
-				"msg5": "**Renovación automática:**",
-				"msg6": "**Próximo regalo:**",
-				"msg7": "**Finalización de la subscripción:**",
-				"msg8": "No tienes ninguna subscripcion a **Fortnite Crew** activa."
+				"msg2": "**Estado:**",
+				"msg3": "Activo",
+				"msg4": "**Nivel:**",
+				"msg5": "**Recompensa mensual:**",
+				"msg6": "**Siguiente nivel:**",
+				"msg7": "{tier} en {n} {months} ({vbucks})",
+				"msg8": "No tienes ninguna suscripción a **Fortnite Crew** activa.",
+				"msg9": "**Se renueva:**",
+				"msg10": "**Renovación:**",
+				"msg11": "**Facturación:**",
+				"msg12": "Renovación en espera",
+				"msg13": "Base",
+				"msg14": "Bronce",
+				"msg15": "Plata",
+				"msg16": "Oro",
+				"msg17": "mes",
+				"msg18": "meses",
+				"msg19": "Nivel máximo"
 			},
 			"bp": {
 				"msg1": "Pase de Batalla",
@@ -617,7 +628,9 @@
 				"msg45": "Trick or Treat",
 				"msg48": "Todas las sesiones",
 				"msg46": "Fortune",
-				"msg47": "Cursed"
+				"msg47": "Cursed",
+				"msg50": "Infinito",
+				"msg51": "Especial"
 			}
 		},
 		"cuenta": {
@@ -2352,10 +2365,10 @@
 				"msg26": "Recursos de la temporada:",
 				"msg27": "Estrellas del pase:",
 				"msg28": "Oro:",
-				"msg29": "Corona de la victoria:",
-				"msg30": "Obtenida:",
-				"msg31": "Coronas de la victoria:",
-				"msg32": "Ultima patida jugada:",
+				"msg29": "Infinito:",
+				"msg30": "Nivel Infinito:",
+				"msg31": "Mejor marca personal:",
+				"msg32": "Última partida jugada:",
 				"msg33": "Fechas partidas:",
 				"msg34": "**Primera:**",
 				"msg35": "**Última:**",
@@ -2403,7 +2416,9 @@
 				"msg77": "OG",
 				"msg78": "Getaway",
 				"msg79": "Construcción:",
-				"msg80": "Cero construcción:"
+				"msg80": "Cero construcción:",
+				"msg81": "Mejor de temporada:",
+				"msg82": "Infinitos eliminados:"
 			},
 			"tienda": {
 				"msg1": "Tienda Battle Royale",

@@ -510,14 +510,25 @@
 				"msg6": "Du bist nicht der Host des Spiels, du bist nicht in einem Spiel oder du bist nicht in Fortnite."
 			},
 			"crew": {
-				"msg1": "**Fortnite-Crew**",
-				"msg2": "**Abonniert:**",
-				"msg3": "**Abrechnungsplattform:**",
-				"msg4": "**Letzte Verlängerung:**",
-				"msg5": "**Automatische Verlängerung:**",
-				"msg6": "**Nächste Belohnung:**",
-				"msg7": "**Abonnementende:**",
-				"msg8": "Du hast kein aktives **Fortnite-Crew**-Abonnement."
+				"msg1": "**Fortnite Crew**",
+				"msg2": "**Status:**",
+				"msg3": "Aktiv",
+				"msg4": "**Stufe:**",
+				"msg5": "**Monatliche Belohnung:**",
+				"msg6": "**Nächste Stufe:**",
+				"msg7": "{tier} in {n} {months} ({vbucks})",
+				"msg8": "Du hast kein aktives **Fortnite Crew**-Abonnement.",
+				"msg9": "**Verlängert sich:**",
+				"msg10": "**Verlängerung:**",
+				"msg11": "**Abrechnung:**",
+				"msg12": "Verlängerung ausstehend",
+				"msg13": "Basis",
+				"msg14": "Bronze",
+				"msg15": "Silber",
+				"msg16": "Gold",
+				"msg17": "Monat",
+				"msg18": "Monate",
+				"msg19": "Höchste Stufe"
 			},
 			"lound": {
 				"msg1": "Lauter Ton im Raum aktiviert."
@@ -636,7 +647,9 @@
 				"msg45": "Trick or Treat",
 				"msg48": "Alle Seasons",
 				"msg46": "Fortune",
-				"msg47": "Cursed"
+				"msg47": "Cursed",
+				"msg50": "Unendlich",
+				"msg51": "Spezial"
 			}
 		},
 		"cuenta": {
@@ -2370,9 +2383,9 @@
 				"msg26": "Saisonressourcen:",
 				"msg27": "Battle-Sterne:",
 				"msg28": "Gold:",
-				"msg29": "Siegkrone:",
-				"msg30": "Erhalten:",
-				"msg31": "Siegkronen:",
+				"msg29": "Infinite:",
+				"msg30": "Infinite-Level:",
+				"msg31": "Persönliche Bestleistung:",
 				"msg32": "Letztes gespieltes Match:",
 				"msg33": "Match-Daten:",
 				"msg34": "**Erstes:**",
@@ -2421,7 +2434,9 @@
 				"msg77": "OG",
 				"msg78": "Getaway",
 				"msg79": "Bauen:",
-				"msg80": "Kein Bauen:"
+				"msg80": "Kein Bauen:",
+				"msg81": "Saison-Bestleistung:",
+				"msg82": "Eliminierte Infinites:"
 			},
 			"tienda": {
 				"msg1": "Battle Royale Laden",
