@@ -13,7 +13,7 @@
     ],
     "copyBaseUrl": "复制基础 URL",
     "stats": [
-      "19 条公开路由"
+      "20 条公开路由"
     ]
   },
   "nav": {
@@ -60,11 +60,13 @@
             "BR 商店",
             "BR 图片",
             "AES 密钥",
-            "代码"
+            "代码",
+            "ModuleId"
           ],
           "subLabels": [
             "商店",
             "AES",
+            "精灵",
             "Admin Panel"
           ]
         },
@@ -102,7 +104,8 @@
     "sec-br-admin": "Admin Panel",
     "sec-stw-assets": "STW 资源",
     "sec-stw-alertas": "STW 警报",
-    "sec-stw-tienda": "STW 商店"
+    "sec-stw-tienda": "STW 商店",
+    "sec-br-espiritus": "精灵"
   },
   "bodyInclude": "api",
   "ui": {

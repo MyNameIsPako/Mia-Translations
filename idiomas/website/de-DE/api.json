@@ -13,7 +13,7 @@
     ],
     "copyBaseUrl": "Basis-URL kopieren",
     "stats": [
-      "19 öffentliche Routen"
+      "20 öffentliche Routen"
     ]
   },
   "nav": {
@@ -60,11 +60,13 @@
             "BR-Shop",
             "BR-Bild",
             "AES-Schlüssel",
+            "ModuleId",
             "Codes"
           ],
           "subLabels": [
             "Shop",
             "AES",
+            "Geister",
             "Admin Panel"
           ]
         },
@@ -102,7 +104,8 @@
     "sec-br-admin": "Admin Panel",
     "sec-stw-assets": "STW-Assets",
     "sec-stw-alertas": "STW-Alarme",
-    "sec-stw-tienda": "STW-Shop"
+    "sec-stw-tienda": "STW-Shop",
+    "sec-br-espiritus": "Geister"
   },
   "bodyInclude": "api",
   "ui": {

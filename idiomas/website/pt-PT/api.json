@@ -13,7 +13,7 @@
     ],
     "copyBaseUrl": "Copiar base URL",
     "stats": [
-      "19 rotas públicas"
+      "20 rotas públicas"
     ]
   },
   "nav": {
@@ -60,11 +60,13 @@
             "Loja BR",
             "Imagem BR",
             "Chaves AES",
+            "ModuleId",
             "Códigos"
           ],
           "subLabels": [
             "Loja",
             "AES",
+            "Espíritos",
             "Admin Panel"
           ]
         },
@@ -102,7 +104,8 @@
     "sec-br-admin": "Admin Panel",
     "sec-stw-assets": "Recursos STW",
     "sec-stw-alertas": "Alertas STW",
-    "sec-stw-tienda": "Loja STW"
+    "sec-stw-tienda": "Loja STW",
+    "sec-br-espiritus": "Espíritos"
   },
   "bodyInclude": "api",
   "ui": {

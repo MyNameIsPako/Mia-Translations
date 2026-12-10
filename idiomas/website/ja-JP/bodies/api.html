@@ -3979,6 +3979,116 @@
                 </article>
               </section>
 
+
+              <section
+                id="sec-br-espiritus"
+                class="api-section api-section-nested"
+                data-route-count="1"
+              >
+                <div class="api-section-header">
+                  <div class="api-section-icon api-icon-br">
+                    <i class="fa-solid fa-ghost"></i>
+                  </div>
+                  <h2>スピリット</h2>
+                </div>
+
+                <article
+                  class="api-endpoint"
+                  id="endpoint-fortnite-sprites-module"
+                  data-route="/fortnite/sprites/module"
+                  data-methods="GET"
+                  data-search="espiritus spirits sprites magpie moduleId currentModuleId extractables premium backend catalog"
+                >
+                  <div class="api-endpoint-top">
+                    <div>
+                      <h3 class="api-endpoint-title">Magpie moduleId（スピリット）</h3>
+                      <div class="api-badges">
+                        <span class="api-badge api-badge-auth">API Key</span
+                        ><span class="api-badge api-badge-premium">Premium</span>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="api-endpoint-desc">
+                    スピリット（extractables）のライブ Magpie <strong>moduleId</strong> と past/override/treasure モジュール、backend catalog URL を返します。<strong>Premium</strong> ルート: Premium API キーが必要です。
+                  </p>
+                  <div class="api-params">
+                    <span class="api-params-label">パラメータなし</span>
+                    Premium API キー認証のみ。
+                  </div>
+                  <div class="api-route">
+                    <span class="api-method api-method-get">GET</span>
+                    <a
+                      href="https://api.miadsc.xyz/v1/fortnite/sprites/module"
+                      target="_blank"
+                      rel="noopener"
+                      >https://api.miadsc.xyz/v1/fortnite/sprites/module</a
+                    >
+                  </div>
+                  <div class="api-response-block">
+                    <span class="api-params-label">レスポンス</span>
+                    <pre class="api-response-json"><code>{
+  "success": true,
+  "currentModuleId": "9cdd0076-97b9-428c-913a-acb19654245e",
+  "moduleId": "70329e8f-f377-4a73-90cf-76b7ace87a07",
+  "pastModuleId": "70329e8f-f377-4a73-90cf-76b7ace87a07",
+  "modules": {
+    "current": "9cdd0076-97b9-428c-913a-acb19654245e",
+    "past": "70329e8f-f377-4a73-90cf-76b7ace87a07",
+    "override": "828c9446-3eb8-497e-a282-d95b92243c14",
+    "treasure": "05b7e211-c684-4622-a9e2-10e6ede94d60"
+  },
+  "backendCatalogUrl": "https://mcp-gc.live.fngw.ol.epicgames.com/fortnite/api/game/v2/extractablerelics/9cdd0076-97b9-428c-913a-acb19654245e/9/getBackendCatalog/"
+}</code></pre>
+                  </div>
+                  <div class="api-response-block">
+                    <span class="api-params-label">Premium なしのエラー</span>
+                    <pre class="api-response-json"><code>{
+  "error": "premium_required",
+  "message": "Esta función requiere una API key premium."
+}</code></pre>
+                  </div>
+                  <div class="api-lang-buttons">
+                    <button
+                      onclick="mostrarEjemplo('fortniteSpritesModule', 'js')"
+                      class="api-lang-btn"
+                    >
+                      <i class="fab fa-js-square"></i> JavaScript
+                    </button>
+                    <button
+                      onclick="mostrarEjemplo('fortniteSpritesModule', 'ts')"
+                      class="api-lang-btn"
+                    >
+                      TypeScript
+                    </button>
+                    <button
+                      onclick="mostrarEjemplo('fortniteSpritesModule', 'py')"
+                      class="api-lang-btn"
+                    >
+                      Python
+                    </button>
+                    <button
+                      onclick="mostrarEjemplo('fortniteSpritesModule', 'java')"
+                      class="api-lang-btn"
+                    >
+                      Java
+                    </button>
+                  </div>
+                  <div id="fortniteSpritesModule-code" class="api-code-panel hidden">
+                    <div class="api-code-head">
+                      <span id="fortniteSpritesModule-lang-title" class="api-code-title"
+                        >JavaScript (Axios):</span
+                      >
+                      <button
+                        class="api-copy-btn"
+                        onclick="copiarCodigo('fortniteSpritesModule')"
+                      >
+                        📋 Copiar
+                      </button>
+                    </div>
+                    <code id="fortniteSpritesModule-code-content"></code>
+                  </div>
+                </article>
+              </section>
               <section
                 id="sec-br-admin"
                 class="api-section api-section-nested"

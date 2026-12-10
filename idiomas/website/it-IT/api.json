@@ -13,7 +13,7 @@
     ],
     "copyBaseUrl": "Copia base URL",
     "stats": [
-      "19 rotte pubbliche"
+      "20 route pubbliche"
     ]
   },
   "nav": {
@@ -60,11 +60,13 @@
             "Negozio BR",
             "Immagine BR",
             "Chiavi AES",
-            "Codici"
+            "Codici",
+            "ModuleId"
           ],
           "subLabels": [
             "Negozio",
             "AES",
+            "Spiriti",
             "Admin Panel"
           ]
         },
@@ -102,7 +104,8 @@
     "sec-br-admin": "Admin Panel",
     "sec-stw-assets": "Risorse STW",
     "sec-stw-alertas": "Avvisi STW",
-    "sec-stw-tienda": "Negozio STW"
+    "sec-stw-tienda": "Negozio STW",
+    "sec-br-espiritus": "Spiriti"
   },
   "bodyInclude": "api",
   "ui": {

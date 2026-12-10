@@ -13,7 +13,7 @@
     ],
     "copyBaseUrl": "ベースURLをコピー",
     "stats": [
-      "公開ルート19件"
+      "公開ルート 20"
     ]
   },
   "nav": {
@@ -60,11 +60,13 @@
             "BRショップ",
             "BR画像",
             "AESキー",
-            "コード"
+            "コード",
+            "ModuleId"
           ],
           "subLabels": [
             "ショップ",
             "AES",
+            "スピリット",
             "Admin Panel"
           ]
         },
@@ -102,7 +104,8 @@
     "sec-br-admin": "Admin Panel",
     "sec-stw-assets": "STWアセット",
     "sec-stw-alertas": "STWアラート",
-    "sec-stw-tienda": "STWショップ"
+    "sec-stw-tienda": "STWショップ",
+    "sec-br-espiritus": "スピリット"
   },
   "bodyInclude": "api",
   "ui": {

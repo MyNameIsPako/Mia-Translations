@@ -13,7 +13,7 @@
     ],
     "copyBaseUrl": "Temel URL’yi kopyala",
     "stats": [
-      "19 genel rota"
+      "20 genel rota"
     ]
   },
   "nav": {
@@ -60,11 +60,13 @@
             "BR mağazası",
             "BR görseli",
             "AES anahtarları",
-            "Kodlar"
+            "Kodlar",
+            "ModuleId"
           ],
           "subLabels": [
             "Mağaza",
             "AES",
+            "Ruhlar",
             "Admin Panel"
           ]
         },
@@ -102,7 +104,8 @@
     "sec-br-admin": "Admin Panel",
     "sec-stw-assets": "STW varlıkları",
     "sec-stw-alertas": "STW uyarıları",
-    "sec-stw-tienda": "STW mağazası"
+    "sec-stw-tienda": "STW mağazası",
+    "sec-br-espiritus": "Ruhlar"
   },
   "bodyInclude": "api",
   "ui": {
