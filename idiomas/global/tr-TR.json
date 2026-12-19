@@ -3411,7 +3411,8 @@
 			"msg1": "Mia'nın Otomatik Winterfest Sistemi",
 			"msg2": "Bugünün hediyesi hesabınızda açıldı",
 			"msg3": "hediyeleri veya kalan günleri `/winterfest` komutuyla kontrol edebilirsiniz",
-			"msg4": "Kontrol her gün UTC 14:00'te (GMT 16:00) yapılır."
+			"msg4": "Kontrol her gün UTC 14:00'te (GMT 16:00) yapılır.",
+			"msg5": "Ödül:"
 		},
 		"add": {
 			"msg1": "Günlük görevleri otomatik değiştirme sistemi",

@@ -3479,7 +3479,8 @@
 			"msg1": "Sistema AutoWinterfest da Mia",
 			"msg2": "O presente de hoje foi aberto na sua conta",
 			"msg3": "você pode verificar os presentes ou os dias restantes usando `/winterfest`",
-			"msg4": "A verificação é feita todos os dias às 14:00h UTC (16:00h GMT)."
+			"msg4": "A verificação é feita todos os dias às 14:00h UTC (16:00h GMT).",
+			"msg5": "Recompensa:"
 		},
 		"add": {
 			"msg1": "Sistema de substituição automática de missões diárias",

@@ -3464,7 +3464,8 @@
 			"msg1": "Mia's AutoWinterfest system",
 			"msg2": "Today's gift has been opened in your account",
 			"msg3": "you can check the gifts or the remaining days using `/winterfest`",
-			"msg4": "The check is done every day at 14:00h UTC (16:00h GMT)."
+			"msg4": "The check is done every day at 14:00h UTC (16:00h GMT).",
+			"msg5": "Belohnung:"
 		},
 		"add": {
 			"msg1": "Auto replace daily missions system",

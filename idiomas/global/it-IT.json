@@ -3513,7 +3513,8 @@
 			"msg1": "Sistema AutoWinterfest di Mia",
 			"msg2": "Il regalo di oggi è stato aperto nel tuo account",
 			"msg3": "puoi controllare i regali o i giorni rimanenti usando `/winterfest`",
-			"msg4": "Il controllo viene effettuato ogni giorno alle 14:00h UTC (16:00h GMT)."
+			"msg4": "Il controllo viene effettuato ogni giorno alle 14:00h UTC (16:00h GMT).",
+			"msg5": "Ricompensa:"
 		},
 		"add": {
 			"msg1": "Sistema di sostituzione automatica delle missioni giornaliere",

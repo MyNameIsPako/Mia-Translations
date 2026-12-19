@@ -3475,7 +3475,8 @@
 			"msg1": "Sistema de AutoWinterfest de Mia",
 			"msg2": "Se abrio el regalo de hoy en tu cuenta",
 			"msg3": "puedes revisar los regalos o los dias que quedan usando `/winterfest`",
-			"msg4": "El check se hace todos los días a las 14:00h UTC (16:00h GMT)."
+			"msg4": "El check se hace todos los días a las 14:00h UTC (16:00h GMT).",
+			"msg5": "Recompensa:"
 		},
 		"add": {
 			"msg1": "Sistema de Auto reemplazar misiones diarias",
