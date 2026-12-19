@@ -474,6 +474,7 @@
 				"msg30": "süper şarjlı",
 				"msg31": "günlük kamp ateşinden",
 				"msg32": "Bu hediyeyi açamazsın çünkü önce başka hediyeleri açman gerekiyor. Başka birini dene.\n\n> Ayrıca bugün hediye açamayabilirsin çünkü günde sadece bir hediye açabilirsin.",
+				"msg33": "Kilitli",
 				"premios": {
 					"ERG.Node.A.1": "Kapkaççı",
 					"ERG.Node.A.2": "Tıka Basa",

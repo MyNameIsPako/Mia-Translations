@@ -473,6 +473,7 @@
 				"msg30": "supercargada",
 				"msg31": "diaria de la fogata",
 				"msg32": "No puedes abrir este regalo por que primero necesitas abrir otros regalos antes, intentalo con otro.\n\n> *Tambien es possible que no puedas abrir regalos hoy ya que solo puedes abrir un regalo por dia.*",
+				"msg33": "Bloqueado",
 				"premios": {
 					"ERG.Node.A.1": "Zampabotín",
 					"ERG.Node.A.2": "Tanquestivo",

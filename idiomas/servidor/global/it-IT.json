@@ -473,6 +473,7 @@
 				"msg30": "supercaricata",
 				"msg31": "giornaliera dal falò",
 				"msg32": "Non puoi aprire questo regalo perché prima devi aprire altri regali. Prova con un altro.\n\n> È anche possibile che oggi tu non possa aprire regali, perché puoi aprire solo un regalo al giorno.",
+				"msg33": "Bloccato",
 				"premios": {
 					"ERG.Node.A.1": "Snaffle",
 					"ERG.Node.A.2": "Tanker",

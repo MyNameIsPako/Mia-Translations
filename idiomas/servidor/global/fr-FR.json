@@ -473,6 +473,7 @@
 				"msg30": "superchargée",
 				"msg31": "quotidienne du feu de camp",
 				"msg32": "Tu ne peux pas ouvrir ce cadeau car tu dois d'abord ouvrir d'autres cadeaux. Essaie avec un autre.\n\n> Il est aussi possible que tu ne puisses pas ouvrir de cadeaux aujourd'hui, car tu ne peux ouvrir qu'un cadeau par jour.",
+				"msg33": "Verrouillé",
 				"premios": {
 					"ERG.Node.A.1": "Chaparde",
 					"ERG.Node.A.2": "Pecto-Raoul",

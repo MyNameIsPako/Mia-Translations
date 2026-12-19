@@ -476,6 +476,7 @@
 				"msg30": "Überladung",
 				"msg31": "täglich vom Lagerfeuer",
 				"msg32": "Du kannst dieses Geschenk nicht öffnen, weil du zuerst andere Geschenke öffnen musst. Versuche ein anderes.\n\n> Es ist auch möglich, dass du heute keine Geschenke öffnen kannst, da du nur ein Geschenk pro Tag öffnen darfst.",
+				"msg33": "Gesperrt",
 				"premios": {
 					"ERG.Node.A.1": "Snaffle",
 					"ERG.Node.A.2": "Tanker",

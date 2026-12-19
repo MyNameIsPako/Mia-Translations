@@ -474,6 +474,7 @@
 				"msg30": "supercharged",
 				"msg31": "daily from the campfire",
 				"msg32": "You can't open this gift because you need to open other gifts first. Try another one.\n\n> It is also possible that you can't open gifts today because you can only open one gift per day.",
+				"msg33": "Locked",
 				"premios": {
 					"ERG.Node.A.1": "Snaffle",
 					"ERG.Node.A.2": "Tanker",
