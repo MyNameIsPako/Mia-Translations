@@ -946,7 +946,18 @@
 				"bulkStatusClean": "Nessuna sanzione",
 				"bulkStatusBanned": "Bannato da Fortnite",
 				"bulkStatusRestricted": "Restrizione al matchmaking",
-				"fakeEpicMessage": "Il tuo account è sospeso da Fortnite fino al 15/07/2026 per violazione delle regole della community."
+				"fakeEpicMessage": "Il tuo account è sospeso da Fortnite fino al 15/07/2026 per violazione delle regole della community.",
+				"msgSocial": "ha un **ban sociale** su Fortnite.",
+				"banTypeSocial": "Ban sociale",
+				"bulkStatusSocial": "Ban sociale",
+				"fieldSocialBan": "Ban sociale",
+				"socialFeatures": {
+					"TEXT_CHAT": "Chat testuale",
+					"VOICE_CHAT": "Chat vocale",
+					"FRIENDS_INVITES": "Inviti agli amici",
+					"MEDIA_UPLOAD": "Caricamento media",
+					"LFG": "Cerca gruppo (LFG)"
+				}
 			},
 			"cuentas": {
 				"msg1": "Non hai usato nessun comando su Mia.",

@@ -965,7 +965,18 @@
 				"bulkStatusClean": "Keine Sanktionen",
 				"bulkStatusBanned": "Von Fortnite gebannt",
 				"bulkStatusRestricted": "Matchmaking-Einschränkung",
-				"fakeEpicMessage": "Dein Konto ist bis zum 15.07.2026 von Fortnite suspendiert, weil du die Community-Richtlinien verletzt hast."
+				"fakeEpicMessage": "Dein Konto ist bis zum 15.07.2026 von Fortnite suspendiert, weil du die Community-Richtlinien verletzt hast.",
+				"msgSocial": "hat eine **soziale Sperre** in Fortnite.",
+				"banTypeSocial": "Soziale Sperre",
+				"bulkStatusSocial": "Soziale Sperre",
+				"fieldSocialBan": "Soziale Sperre",
+				"socialFeatures": {
+					"TEXT_CHAT": "Textchat",
+					"VOICE_CHAT": "Sprachchat",
+					"FRIENDS_INVITES": "Freundeseinladungen",
+					"MEDIA_UPLOAD": "Medien-Upload",
+					"LFG": "Gruppensuche (LFG)"
+				}
 			},
 			"cuentas": {
 				"msg1": "Du hast keinen Befehl in Mia verwendet.",

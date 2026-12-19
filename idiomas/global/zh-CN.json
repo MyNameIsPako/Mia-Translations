@@ -947,7 +947,18 @@
 				"bulkStatusClean": "无处罚",
 				"bulkStatusBanned": "已被 Fortnite 封禁",
 				"bulkStatusRestricted": "匹配限制",
-				"fakeEpicMessage": "由于违反社区规则，您的账户已被暂停游玩 Fortnite，直至 2026/07/15。"
+				"fakeEpicMessage": "由于违反社区规则，您的账户已被暂停游玩 Fortnite，直至 2026/07/15。",
+				"msgSocial": "在Fortnite中受到**社交封禁**。",
+				"banTypeSocial": "社交封禁",
+				"bulkStatusSocial": "社交封禁",
+				"fieldSocialBan": "社交封禁",
+				"socialFeatures": {
+					"TEXT_CHAT": "文字聊天",
+					"VOICE_CHAT": "语音聊天",
+					"FRIENDS_INVITES": "好友邀请",
+					"MEDIA_UPLOAD": "媒体上传",
+					"LFG": "寻找队伍 (LFG)"
+				}
 			},
 			"cuentas": {
 				"msg1": "你还没有在Mia中使用任何命令。",

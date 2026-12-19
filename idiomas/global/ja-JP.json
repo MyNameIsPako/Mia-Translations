@@ -946,7 +946,18 @@
 				"bulkStatusClean": "制裁なし",
 				"bulkStatusBanned": "Fortnite から BAN",
 				"bulkStatusRestricted": "マッチメイキング制限",
-				"fakeEpicMessage": "コミュニティ規約違反のため、2026年7月15日まで Fortnite が停止されています."
+				"fakeEpicMessage": "コミュニティ規約違反のため、2026年7月15日まで Fortnite が停止されています.",
+				"msgSocial": "はFortniteで**ソーシャルBAN**を受けています。",
+				"banTypeSocial": "ソーシャルBAN",
+				"bulkStatusSocial": "ソーシャルBAN",
+				"fieldSocialBan": "ソーシャルBAN",
+				"socialFeatures": {
+					"TEXT_CHAT": "テキストチャット",
+					"VOICE_CHAT": "ボイスチャット",
+					"FRIENDS_INVITES": "フレンド招待",
+					"MEDIA_UPLOAD": "メディアアップロード",
+					"LFG": "グループ検索 (LFG)"
+				}
 			},
 			"cuentas": {
 				"msg1": "Miaでコマンドを一度も使用していません。",
