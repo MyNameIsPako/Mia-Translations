@@ -3322,6 +3322,13 @@
         "msg27": "Limited",
         "msg28": "Ultimate"
       }
+    },
+    "paneles": {
+      "panelSeguridad": {
+        "msg15": "Canlı izinsiz giriş algıla",
+        "msg16": "Canlı izinsiz giriş algıla **etkin** (biri partiye veya maça katılırsa uyarır).",
+        "msg17": "Canlı izinsiz giriş algıla **devre dışı**."
+      }
     }
   },
   "errores": {
@@ -3505,6 +3512,23 @@
       "msg3": "Alınan öğeler",
       "msg4": "zaten dolabında",
       "msg5": "Korsan mağazası kontrol edildi:"
+    },
+    "si": {
+      "msg1": "Hesabında şüpheli etkinlik tespit edildi.",
+      "msg2": "Birisi maça girdi veya grubu taşıdı",
+      "msg3": "Birisi hesabın grubuna katıldı",
+      "msg4": "Başka bir oturum Epic hesabının bağlantısını kesti",
+      "msg5": "Bu sensen 2 saat sessize al. Değilsen partiyi kapat ve Epic şifreni değiştir.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "Bendim (2s sessiz)",
+      "msg8": "Grubu kapat",
+      "msg9": "Epic Güvenlik",
+      "msg10": "`{account}` için uyarılar 2 saat sessize alındı.",
+      "msg11": "`{account}` grubu gizliye alındı.",
+      "msg12": "Grup gizliye alınamadı (lider olmayabilirsin veya grup yok).",
+      "msg13": "Olay",
+      "msg14": "Algılandı",
+      "msg15": "V-Papel"
     }
   },
   "chatImputAndMs": {

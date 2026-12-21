@@ -3282,6 +3282,11 @@
         "export": {
           "msg1": "Impossibile esportare il file perché non esiste o perché è un file .ini, usa il parametro `ini` se pensi che sia un file `.ini`."
         }
+      },
+      "panelSeguridad": {
+        "msg15": "Rileva intrusione dal vivo",
+        "msg16": "Rileva intrusione dal vivo **attivato** (avvisa se qualcuno entra nel gruppo o in partita).",
+        "msg17": "Rileva intrusione dal vivo **disattivato**."
       }
     },
     "lft": {
@@ -3607,6 +3612,23 @@
       "msg3": "Oggetti riscattati",
       "msg4": "già nel tuo armadietto",
       "msg5": "Negozio pirata controllato su"
+    },
+    "si": {
+      "msg1": "Attività sospetta rilevata sul tuo account.",
+      "msg2": "Qualcuno è entrato in partita o ha spostato il gruppo",
+      "msg3": "Qualcuno si è unito al gruppo dell'account",
+      "msg4": "Un'altra sessione ha disconnesso il tuo account Epic",
+      "msg5": "Se eri tu, premi silenzia 2h. Altrimenti chiudi il gruppo e cambia la password di Epic.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "Ero io (silenzia 2h)",
+      "msg8": "Chiudi gruppo",
+      "msg9": "Sicurezza Epic",
+      "msg10": "Avvisi silenziati per 2h su `{account}`.",
+      "msg11": "Gruppo impostato su privato su `{account}`.",
+      "msg12": "Impossibile impostare il gruppo su privato (forse non sei leader o non c'è gruppo).",
+      "msg13": "Evento",
+      "msg14": "Rilevato",
+      "msg15": "V-Bucks"
     }
   },
   "chatImputAndMs": {

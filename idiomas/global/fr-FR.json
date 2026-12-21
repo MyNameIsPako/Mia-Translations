@@ -2875,7 +2875,10 @@
         "msg11": "Détecter les dépenses de V-Bucks **désactivé**.",
         "msg12": "Détecter les connexions externes",
         "msg13": "Détecter les connexions externes **activé**.",
-        "msg14": "Détecter les connexions externes **désactivé**."
+        "msg14": "Détecter les connexions externes **désactivé**.",
+        "msg15": "Détecter les intrusions en direct",
+        "msg16": "Détecter les intrusions en direct **activé** (alerte si quelqu'un rejoint le groupe ou une partie).",
+        "msg17": "Détecter les intrusions en direct **désactivé**."
       }
     },
     "stw": {
@@ -3539,6 +3542,23 @@
       "msg3": "Objets récupérés",
       "msg4": "déjà dans ton casier",
       "msg5": "Boutique pirate vérifiée sur"
+    },
+    "si": {
+      "msg1": "Activité suspecte détectée sur votre compte.",
+      "msg2": "Quelqu'un a lancé une partie ou déplacé le groupe",
+      "msg3": "Quelqu'un a rejoint le groupe du compte",
+      "msg4": "Une autre session a déconnecté ton compte Epic",
+      "msg5": "Si c'était vous, appuyez sur couper 2h. Sinon, fermez le groupe et changez votre mot de passe Epic.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "C'était moi (2h)",
+      "msg8": "Fermer le groupe",
+      "msg9": "Sécurité Epic",
+      "msg10": "Alertes coupées 2h pour `{account}`.",
+      "msg11": "Groupe passé en privé sur `{account}`.",
+      "msg12": "Impossible de passer le groupe en privé (peut-être pas chef ou aucun groupe).",
+      "msg13": "Événement",
+      "msg14": "Détecté",
+      "msg15": "V-Bucks"
     }
   },
   "chatImputAndMs": {

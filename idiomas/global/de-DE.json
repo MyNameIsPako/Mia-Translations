@@ -2894,7 +2894,10 @@
         "msg11": "V-Bucks-Ausgaben erkennen **deaktiviert**.",
         "msg12": "Externe Verbindungen erkennen",
         "msg13": "Externe Verbindungen erkennen **aktiviert**.",
-        "msg14": "Externe Verbindungen erkennen **deaktiviert**."
+        "msg14": "Externe Verbindungen erkennen **deaktiviert**.",
+        "msg15": "Live-Eindringen erkennen",
+        "msg16": "Live-Eindringen erkennen **aktiviert** (warnt, wenn jemand der Gruppe oder einem Match beitritt).",
+        "msg17": "Live-Eindringen erkennen **deaktiviert**."
       }
     },
     "stw": {
@@ -3558,6 +3561,23 @@
       "msg3": "Eingeforderte Items",
       "msg4": "bereits im Spind",
       "msg5": "Piraten-Shop geprüft für"
+    },
+    "si": {
+      "msg1": "Verdächtige Aktivität in deinem Konto erkannt.",
+      "msg2": "Jemand hat ein Match gestartet oder die Gruppe bewegt",
+      "msg3": "Jemand ist der Gruppe des Kontos beigetreten",
+      "msg4": "Eine andere Sitzung hat dein Epic-Konto getrennt",
+      "msg5": "Wenn du das warst, drücke 2 Std. stumm. Sonst schließe die Gruppe und ändere dein Epic-Passwort.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "Ich war's (2h stumm)",
+      "msg8": "Gruppe sperren",
+      "msg9": "Epic-Sicherheit",
+      "msg10": "Warnungen für 2h auf `{account}` stummgeschaltet.",
+      "msg11": "Gruppe auf `{account}` auf privat gestellt.",
+      "msg12": "Gruppe konnte nicht auf privat gestellt werden (vielleicht bist du nicht Anführer oder es gibt keine Gruppe).",
+      "msg13": "Ereignis",
+      "msg14": "Erkannt",
+      "msg15": "V-Bucks"
     }
   },
   "chatImputAndMs": {

@@ -2876,7 +2876,10 @@
         "msg11": "Detect V-Bucks spending **disabled**.",
         "msg12": "Detect external connections",
         "msg13": "Detect external connections **enabled**.",
-        "msg14": "Detect external connections **disabled**."
+        "msg14": "Detect external connections **disabled**.",
+        "msg15": "Detect live intrusion",
+        "msg16": "Detect live intrusion **enabled** (alerts if someone joins the party or a match).",
+        "msg17": "Detect live intrusion **disabled**."
       }
     },
     "stw": {
@@ -3540,6 +3543,23 @@
       "msg3": "Claimed items",
       "msg4": "already in your locker",
       "msg5": "Pirate shop checked on"
+    },
+    "si": {
+      "msg1": "Suspicious activity was detected on your account.",
+      "msg2": "Someone queued a match or moved the party",
+      "msg3": "Someone joined the account party",
+      "msg4": "Another session disconnected your Epic account",
+      "msg5": "If this was you, press mute 2h. Otherwise, close the party and change your Epic password.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "It was me (mute 2h)",
+      "msg8": "Lock party",
+      "msg9": "Epic Security",
+      "msg10": "Alerts muted for 2h on `{account}`.",
+      "msg11": "Party set to private on `{account}`.",
+      "msg12": "Could not set the party to private (maybe you are not leader or there is no party).",
+      "msg13": "Event",
+      "msg14": "Detected",
+      "msg15": "V-Bucks"
     }
   },
   "chatImputAndMs": {

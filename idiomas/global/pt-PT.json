@@ -2909,7 +2909,10 @@
         "msg11": "Detetar gastos de V-Bucks **desativado**.",
         "msg12": "Detetar ligações externas",
         "msg13": "Detetar ligações externas **ativado**.",
-        "msg14": "Detetar ligações externas **desativado**."
+        "msg14": "Detetar ligações externas **desativado**.",
+        "msg15": "Detetar intrusão em direto",
+        "msg16": "Detetar intrusão em direto **ativado** (avisa se alguém entrar no grupo ou numa partida).",
+        "msg17": "Detetar intrusão em direto **desativado**."
       }
     },
     "stw": {
@@ -3573,6 +3576,23 @@
       "msg3": "Itens resgatados",
       "msg4": "já no teu cacifo",
       "msg5": "Loja pirata verificada em"
+    },
+    "si": {
+      "msg1": "Atividade suspeita detetada na tua conta.",
+      "msg2": "Alguém entrou numa partida ou moveu o grupo",
+      "msg3": "Alguém entrou no grupo da conta",
+      "msg4": "Outra sessão desligou a tua conta Epic",
+      "msg5": "Se foste tu, prime silenciar 2h. Caso contrário, fecha o grupo e altera a palavra-passe da Epic.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "Fui eu (silenciar 2h)",
+      "msg8": "Fechar grupo",
+      "msg9": "Segurança Epic",
+      "msg10": "Alertas silenciados 2h para `{account}`.",
+      "msg11": "Grupo definido como privado em `{account}`.",
+      "msg12": "Não foi possível colocar o grupo em privado (talvez não sejas líder ou não haja grupo).",
+      "msg13": "Evento",
+      "msg14": "Detetado",
+      "msg15": "V-Bucks"
     }
   },
   "chatImputAndMs": {

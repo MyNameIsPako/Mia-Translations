@@ -2876,7 +2876,10 @@
         "msg11": "Detectar gastos de V-Bucks **desactivado**.",
         "msg12": "Detectar conexiones externas",
         "msg13": "Detectar conexiones externas **activado**.",
-        "msg14": "Detectar conexiones externas **desactivado**."
+        "msg14": "Detectar conexiones externas **desactivado**.",
+        "msg15": "Detectar intrusión en vivo",
+        "msg16": "Detectar intrusión en vivo **activado** (avisa si alguien entra al grupo o a partida).",
+        "msg17": "Detectar intrusión en vivo **desactivado**."
       }
     },
     "stw": {
@@ -3541,6 +3544,23 @@
       "msg3": "Items reclamados",
       "msg4": "ya en tu taquilla",
       "msg5": "Se revisó la tienda pirata en"
+    },
+    "si": {
+      "msg1": "Se detectó actividad sospechosa en tu cuenta.",
+      "msg2": "Alguien entró a partida o movió el grupo",
+      "msg3": "Alguien se unió al grupo de la cuenta",
+      "msg4": "Otra sesión desconectó tu cuenta de Epic",
+      "msg5": "Si fuiste tú, pulsa silenciar 2h. Si no, cierra la party y cambia la contraseña en Epic.",
+      "msg6": "**{from}** -> **{to}**",
+      "msg7": "Fui yo (silenciar 2h)",
+      "msg8": "Cerrar party",
+      "msg9": "Seguridad Epic",
+      "msg10": "Alertas silenciadas 2h para `{account}`.",
+      "msg11": "Party puesta en privada en `{account}`.",
+      "msg12": "No se pudo poner la party en privada (quizá no eres líder o ya no hay grupo).",
+      "msg13": "Evento",
+      "msg14": "Detectado",
+      "msg15": "PaVos"
     }
   },
   "chatImputAndMs": {
