@@ -586,7 +586,18 @@
         "msg18": "Preis:",
         "msg19": "Kontostand:",
         "msg20": "Kauf abgebrochen",
-        "msg21": "erfolgreich gekauft"
+        "msg21": "erfolgreich gekauft",
+        "msg22": "Pass-Belohnungen",
+        "msg23": "{count} eingelöst",
+        "msg24": "Keine Belohnungen eingelöst",
+        "msg25": "{count} offen, zu wenig Punkte oder noch gesperrt",
+        "msg26": "Nur Gratis-Track (Pass nicht im Besitz)",
+        "msg27": "Guthaben",
+        "msg28": "Kampfsterne",
+        "msg29": "LEGO-Punkte",
+        "msg30": "Musiknoten",
+        "msg31": "OG-Punkte",
+        "msg32": "Derzeit keine Belohnungen zum Einlösen verfügbar."
       },
       "sprites": {
         "msg1": "Keine Geister im Inventar.",

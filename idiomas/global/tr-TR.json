@@ -568,7 +568,18 @@
         "msg18": "Fiyat:",
         "msg19": "Bakiye:",
         "msg20": "Satın alma iptal edildi",
-        "msg21": "başarıyla satın alındı"
+        "msg21": "başarıyla satın alındı",
+        "msg22": "Bilet ödülleri",
+        "msg23": "{count} alındı",
+        "msg24": "Alınan ödül yok",
+        "msg25": "{count} kaldı, puan yetersiz veya kilitli",
+        "msg26": "Yalnızca ücretsiz yol (bilet sahip değil)",
+        "msg27": "Bakiye",
+        "msg28": "Savaş Yıldızı",
+        "msg29": "LEGO puanı",
+        "msg30": "Müzik notası",
+        "msg31": "OG puanı",
+        "msg32": "Şu anda alınabilecek ödül yok."
       },
       "sprites": {
         "msg1": "Envanterinde ruh yok.",

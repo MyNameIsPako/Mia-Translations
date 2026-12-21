@@ -567,7 +567,18 @@
         "msg18": "Preço:",
         "msg19": "Saldo:",
         "msg20": "Compra cancelada",
-        "msg21": "comprado com sucesso"
+        "msg21": "comprado com sucesso",
+        "msg22": "Recompensas do passe",
+        "msg23": "{count} resgatada(s)",
+        "msg24": "Nenhuma recompensa resgatada",
+        "msg25": "{count} restante(s), faltam pontos ou ainda bloqueado",
+        "msg26": "Apenas trilha grátis (passe não adquirido)",
+        "msg27": "Saldo",
+        "msg28": "Estrelas",
+        "msg29": "Pontos LEGO",
+        "msg30": "Notas musicais",
+        "msg31": "Pontos OG",
+        "msg32": "Não há recompensas disponíveis para resgatar agora."
       },
       "sprites": {
         "msg1": "Você não tem espíritos no inventário.",

@@ -567,7 +567,18 @@
         "msg18": "Prezzo:",
         "msg19": "Saldo:",
         "msg20": "Acquisto annullato",
-        "msg21": "acquistato con successo"
+        "msg21": "acquistato con successo",
+        "msg22": "Ricompense del pass",
+        "msg23": "{count} riscattata/e",
+        "msg24": "Nessuna ricompensa riscattata",
+        "msg25": "{count} rimanente/i, punti insufficienti o ancora bloccato",
+        "msg26": "Solo tracciato gratuito (pass non posseduto)",
+        "msg27": "Saldo",
+        "msg28": "Stelle",
+        "msg29": "Punti LEGO",
+        "msg30": "Note musicali",
+        "msg31": "Punti OG",
+        "msg32": "Nessuna ricompensa disponibile da riscattare ora."
       },
       "sprites": {
         "msg1": "Nessuno spirito nell'inventario.",

@@ -583,7 +583,18 @@
         "msg18": "Precio:",
         "msg19": "Balance:",
         "msg20": "Compra cancelada",
-        "msg21": "comprado correctamente"
+        "msg21": "comprado correctamente",
+        "msg22": "Recompensas del pase",
+        "msg23": "{count} reclamada(s)",
+        "msg24": "Ninguna recompensa reclamada",
+        "msg25": "{count} pendiente(s), faltan puntos o sigue bloqueado",
+        "msg26": "Solo track gratis (pase no adquirido)",
+        "msg27": "Balance",
+        "msg28": "Estrellas",
+        "msg29": "Puntos LEGO",
+        "msg30": "Notas musicales",
+        "msg31": "Puntos OG",
+        "msg32": "No hay recompensas disponibles para reclamar ahora."
       },
       "sprites": {
         "msg1": "No tienes espíritus en tu inventario.",

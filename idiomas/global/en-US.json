@@ -568,7 +568,18 @@
         "msg18": "Preis:",
         "msg19": "Kontostand:",
         "msg20": "Kauf abgebrochen",
-        "msg21": "erfolgreich gekauft"
+        "msg21": "erfolgreich gekauft",
+        "msg22": "Pass rewards",
+        "msg23": "{count} claimed",
+        "msg24": "No rewards claimed",
+        "msg25": "{count} left, not enough points or still locked",
+        "msg26": "Free track only (pass not owned)",
+        "msg27": "Balance",
+        "msg28": "Battle Stars",
+        "msg29": "LEGO points",
+        "msg30": "Music notes",
+        "msg31": "OG points",
+        "msg32": "No rewards available to claim right now."
       },
       "sprites": {
         "msg1": "You have no spirits in your inventory.",

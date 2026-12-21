@@ -567,7 +567,18 @@
         "msg18": "Preis:",
         "msg19": "Kontostand:",
         "msg20": "Kauf abgebrochen",
-        "msg21": "erfolgreich gekauft"
+        "msg21": "erfolgreich gekauft",
+        "msg22": "パス報酬",
+        "msg23": "{count}件受け取り済み",
+        "msg24": "受け取り可能な報酬はありません",
+        "msg25": "残り{count}件、ポイント不足または未解放",
+        "msg26": "無料トラックのみ (パス未所有)",
+        "msg27": "残高",
+        "msg28": "バトルスター",
+        "msg29": "LEGOポイント",
+        "msg30": "ミュージックノート",
+        "msg31": "OGポイント",
+        "msg32": "現在受け取れる報酬はありません。"
       },
       "sprites": {
         "msg1": "インベントリに精霊がありません。",

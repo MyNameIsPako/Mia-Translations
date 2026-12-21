@@ -567,7 +567,18 @@
         "msg18": "Prix :",
         "msg19": "Solde :",
         "msg20": "Achat annulé",
-        "msg21": "acheté avec succès"
+        "msg21": "acheté avec succès",
+        "msg22": "Récompenses du passe",
+        "msg23": "{count} réclamée(s)",
+        "msg24": "Aucune récompense réclamée",
+        "msg25": "{count} restante(s), pas assez de points ou encore verrouillé",
+        "msg26": "Piste gratuite uniquement (passe non possédé)",
+        "msg27": "Solde",
+        "msg28": "Étoiles",
+        "msg29": "Points LEGO",
+        "msg30": "Notes musicales",
+        "msg31": "Points OG",
+        "msg32": "Aucune récompense disponible à réclamer pour le moment."
       },
       "sprites": {
         "msg1": "Aucun esprit dans votre inventaire.",
