@@ -1,0 +1,73 @@
+{
+  "idioma": "pt_BR",
+  "fortniteAPI": "pt-BR",
+  "comandos": {
+    "auth": {
+      "cuenta": {
+        "login": {
+          "msg1": "Acesse epicgames.com/activate e insira o seguinte código: ${device_code}",
+          "msg2": "✅ A conta já estava registrada, autenticação foi atualizada",
+          "msg3": "✅ A conta foi registrada com sucesso",
+          "err1": "❌ A conta com a qual você se registrou não é a mesma que a atual",
+          "err2": "❌ Você não se registrou a tempo",
+          "err3": "❌ Erro ao registrar, o código não é válido",
+          "err4": "❌ Você está na blacklist da Mia"
+        },
+        "logout": {
+          "msg1": "✅ Conta removida da Mia"
+        }
+      },
+      "lobby": {
+        "fake-crowns": {
+          "msg1": "✅ Coroas definidas para ${crowns}",
+          "err1": "❌ As coroas devem ser um número"
+        },
+        "fake-level": {
+          "msg1": "✅ Nível definido para ${level}",
+          "err1": "❌ O nível deve ser um número"
+        },
+        "hide": {
+          "msg1": "✅ Membro ocultado",
+          "err1": "❌ Você precisa especificar um membro",
+          "err2": "❌ Membro não encontrado"
+        },
+        "common": {
+          "err1": "❌ Você não está online"
+        }
+      },
+      "otro": {
+        "dupelobby": {
+          "msg1": "✅ DupeLobby ativado!\n- Solte um item no chão, pegue-o e comece a duplicar!",
+          "err1": "❌ Você não está em uma partida ou está ausente no jogo.",
+          "err2": "❌ Falha no DupeLobby!\n- Ainda não se passaram 6/7 minutos ou a base não está com bug."
+        }
+      },
+      "stw": {
+        "mk": {
+          "msg1": "🕓 Carregando...",
+          "msg2": "❌ Você não está em uma partida",
+          "msg3": "✅ Expulso da partida",
+          "msg4": "❌ Para usar este comando você precisa adicionar {name} como amigo no Fortnite."
+        },
+        "mkc": {
+          "msg1": "🕓 Carregando...",
+          "msg2": "❌ Você não está em uma partida",
+          "msg3": "🕓 Expulso da partida, coletando suas recompensas...",
+          "msg4": "✅ Expulso e recompensas coletadas",
+          "msg5": "- Baús abertos:",
+          "msg6": "- Recompensas de desafios:",
+          "msg7": "- Alertas de missão:",
+          "msg8": "❌ Você precisa estar na tela final da partida.",
+          "msg9": "❌ Para usar este comando você precisa adicionar {name} como amigo no Fortnite."
+        }
+      }
+    },
+    "general": {
+      "ayuda": {
+        "msg1": "Możesz użyć mhelp use lub mhelp alias, aby dowiedzieć się, jak korzystać z komend i ich aliasów"
+      },
+      "eq": {},
+      "ping": {}
+    }
+  }
+}
